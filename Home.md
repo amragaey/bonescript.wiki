@@ -1,1 +1,1 @@
-<object width="853" height="480"><param name="movie" value="http://www.youtube.com/v/ZgDtklInLSg?version=3&amp;hl=en_US"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param><embed src="http://www.youtube.com/v/ZgDtklInLSg?version=3&amp;hl=en_US" type="application/x-shockwave-flash" width="853" height="480" allowscriptaccess="always" allowfullscreen="true"></embed></object>
+http://youtu.be/ZgDtklInLSg
