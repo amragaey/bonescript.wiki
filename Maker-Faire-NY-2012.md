@@ -10,6 +10,6 @@ The event-driven model of Node.JS’s JavaScript implementation provides an opti
 
 An introduction to the reasoning behind building Bonescript is given along with a brief tutorial on the environment and API. The basics behind building add-on hardware is also covered along with concepts that will result in minimal software development.
 
-Announcement: http://www.oscon.com/oscon2012/public/schedule/detail/24153
-Slides: http://www.slideshare.net/OReillyOSCON/bonescript-at-oscon-2012
+Announcement: http://www.oscon.com/oscon2012/public/schedule/detail/24153<br />
+Slides: http://www.slideshare.net/OReillyOSCON/bonescript-at-oscon-2012<br />
 Demo video: http://youtu.be/ZgDtklInLSg
