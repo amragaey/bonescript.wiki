@@ -3,7 +3,8 @@ Creating a quick landing page for my Maker Faire NY 2012 presentation proposal.
 My plan is to start with my OSCON presentation, simplify it for a non-programming crowd, demonstrate Blockly and focus on the BMP085 temperature and pressure sensor demo.
 
 # Actual presentation source
-https://github.com/jadonk/bonescript/tree/maker-faire-ny-2012
+Source: https://github.com/jadonk/bonescript/tree/maker-faire-ny-2012
+Semi-live (BeagleBone-less): http://beagleboard.org/static/bonescript/bone101/maker_faire.html
 
 # OSCON presentation
 Announcement: http://www.oscon.com/oscon2012/public/schedule/detail/24153<br />
