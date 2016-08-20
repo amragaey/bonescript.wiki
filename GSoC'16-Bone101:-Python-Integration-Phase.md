@@ -15,6 +15,7 @@ The ace-editor in bone101, was initially supporting Javascript syntax. I added s
 
 The page contains three text areas; the script code (in Python) , standard input (if user waits for some input in the program), output (prints stdout if run successfully or stderr if anything went wrong), and the run and restore buttons that will be used to start and stop the execution of the python script.
 
+***
 
 ### The Python Runner Script
 Repository: https://github.com/amragaey/bonescript/tree/python-runner 
@@ -29,14 +30,13 @@ Let’s have a look into the Python Runner module written in bonescript.
 1. User sends the code and standard input(if exists) to bonescript python runner.
 2. Server creates a temporary folder with random number on beaglebone to save the code and user inputs to it, and will contain the output file after execution complete.
 3. Server create a new file called ‘script.py’ and saves the code into it, and saves the standard input into another file called ‘inputFile’.
-‘Let’s assume a folder now called ‘8935582107aadd1a9f1d’ contains two files script.py and inputFile’ 
+_‘Let’s assume a folder now called ‘8935582107aadd1a9f1d’ contains two files script.py and inputFile’_ 
 4. The python file is executed on beaglebone terminal with proper arguments, and the execution result is written to output.text file.
-‘The  folder ‘8935582107aadd1a9f1d’ contains now output.text that contains the execution result ’ .
+_‘The  folder ‘8935582107aadd1a9f1d’ contains now output.text that contains the execution result ’ ._
 5. The output file contents is then sent back to the user.
 6. If user clicks on ‘reset’ button, the process terminate, and the temporary folder is removed.
 
-
-_I used a temporary folder as wrapper for each python script files to guarantee uniqueness of file names and avoid any overrides/or conflicts_
+I used a temporary folder as wrapper for each python script files to guarantee uniqueness of file names and avoid any overrides/or conflicts
 
 ### A look into the code
 The design of the runner is based on main function pythonRunner and sub-functions attached to its prototype. The use of prototype here is to make the design more like an OOP design, the variables of main function is easily accessible to all sub functions, what makes the code easier to read and to scale. 
